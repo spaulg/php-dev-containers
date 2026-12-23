@@ -8,7 +8,7 @@ Subject: php-fpm-sysconfdir
 
 --- a/sapi/fpm/fpm/fpm_conf.c
 +++ b/sapi/fpm/fpm/fpm_conf.c
-@@ -1852,7 +1852,7 @@
+@@ -1834,7 +1834,7 @@
  		char *tmp;
  
  		if (fpm_globals.prefix == NULL) {

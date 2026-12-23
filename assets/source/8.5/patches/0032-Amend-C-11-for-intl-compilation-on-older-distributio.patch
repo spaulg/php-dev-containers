@@ -8,7 +8,7 @@ Subject: Amend C++11 for intl compilation on older distributions
 
 --- a/ext/intl/config.m4
 +++ b/ext/intl/config.m4
-@@ -95,7 +95,7 @@
+@@ -96,7 +96,7 @@
      PHP_CXX_COMPILE_STDCXX([11], [mandatory], [PHP_INTL_STDCXX])
    ])
  

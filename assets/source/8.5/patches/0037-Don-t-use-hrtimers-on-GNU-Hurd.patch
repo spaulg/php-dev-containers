@@ -12,7 +12,7 @@ This patch solves the build error:
 
 --- a/Zend/zend_hrtime.h
 +++ b/Zend/zend_hrtime.h
-@@ -37,7 +37,10 @@
+@@ -38,7 +38,10 @@
  #define ZEND_HRTIME_PLATFORM_HPUX    0
  #define ZEND_HRTIME_PLATFORM_AIX     0
  

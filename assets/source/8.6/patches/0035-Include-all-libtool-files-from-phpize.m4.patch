@@ -1,0 +1,8 @@
+From: =?utf-8?b?T25kxZllaiBTdXLDvQ==?= <ondrej@sury.org>
+Date: Sun, 18 Oct 2020 13:31:37 +0200
+Subject: Include all libtool files from phpize.m4
+
+---
+ scripts/phpize.m4 | 4 ++++
+ 1 file changed, 4 insertions(+)
+

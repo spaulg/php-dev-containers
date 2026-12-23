@@ -10,7 +10,7 @@ Subject: php-5.3.3-macropen
 
 --- a/ext/dba/dba.c
 +++ b/ext/dba/dba.c
-@@ -930,7 +930,7 @@
+@@ -969,7 +969,7 @@
  		}
  	}
  
