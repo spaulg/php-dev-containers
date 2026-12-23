@@ -15,11 +15,9 @@ Last-Update: 2022-05-02
  build/ax_gcc_func_attribute.m4 | 2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
-diff --git a/build/ax_gcc_func_attribute.m4 b/build/ax_gcc_func_attribute.m4
-index 79478f5..355ea92 100644
 --- a/build/ax_gcc_func_attribute.m4
 +++ b/build/ax_gcc_func_attribute.m4
-@@ -227,7 +227,7 @@ AC_DEFUN([AX_GCC_FUNC_ATTRIBUTE], [
+@@ -227,7 +227,7 @@
              dnl GCC doesn't exit with an error if an unknown attribute is
              dnl provided but only outputs a warning, so accept the attribute
              dnl only if no warning were issued.

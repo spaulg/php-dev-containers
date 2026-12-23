@@ -104,7 +104,7 @@ Subject: php-5.4.7-libdb
  PHP_MINIT_FUNCTION(dba);
  PHP_MSHUTDOWN_FUNCTION(dba);
  PHP_MINFO_FUNCTION(dba);
-@@ -444,6 +448,10 @@
+@@ -465,6 +469,10 @@
  
  	php_info_print_table_start();
  	php_info_print_table_row(2, "DBA support", "enabled");

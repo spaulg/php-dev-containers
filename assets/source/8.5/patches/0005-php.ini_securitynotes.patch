@@ -21,7 +21,7 @@ Subject: php.ini_securitynotes
  ;open_basedir =
  
  ; This directive allows you to disable certain functions.
-@@ -1289,7 +1295,7 @@
+@@ -1299,7 +1305,7 @@
  ; where MODE is the octal representation of the mode. Note that this
  ; does not overwrite the process's umask.
  ; https://php.net/session.save-path

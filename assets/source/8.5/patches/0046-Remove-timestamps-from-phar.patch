@@ -12,7 +12,7 @@ https://gist.github.com/jelly/96847934239aac19c512c54ca65d6baa
 
 --- a/ext/phar/phar.c
 +++ b/ext/phar/phar.c
-@@ -2974,7 +2974,7 @@
+@@ -3004,7 +3004,7 @@
  			4: metadata-len
  			+: metadata
  		*/
@@ -23,7 +23,7 @@ https://gist.github.com/jelly/96847934239aac19c512c54ca65d6baa
  		phar_set_32(entry_buffer+8, entry->compressed_filesize);
 --- a/ext/phar/util.c
 +++ b/ext/phar/util.c
-@@ -700,7 +700,7 @@
+@@ -732,7 +732,7 @@
  
  	phar_add_virtual_dirs(phar, path, path_len);
  	etemp.is_modified = 1;

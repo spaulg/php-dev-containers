@@ -15,8 +15,6 @@ https://tests.reproducible-builds.org/debian/issues/bookworm/paths_vary_due_to_u
  scripts/phpize.in     | 2 +-
  2 files changed, 2 insertions(+), 2 deletions(-)
 
-diff --git a/scripts/php-config.in b/scripts/php-config.in
-index 45a0759..05307ee 100644
 --- a/scripts/php-config.in
 +++ b/scripts/php-config.in
 @@ -1,6 +1,6 @@
@@ -27,11 +25,9 @@ index 45a0759..05307ee 100644
  prefix="@prefix@"
  datarootdir="@datarootdir@"
  exec_prefix="@exec_prefix@"
-diff --git a/scripts/phpize.in b/scripts/phpize.in
-index 0dcfe21..0d71e79 100644
 --- a/scripts/phpize.in
 +++ b/scripts/phpize.in
-@@ -7,7 +7,7 @@ exec_prefix="`eval echo @exec_prefix@`"
+@@ -7,7 +7,7 @@
  phpdir="$prefix/lib/php/@DEBIAN_PHP_API@/build"
  includedir="$prefix/include/php/@DEBIAN_PHP_API@"
  builddir="`pwd`"
